@@ -14,48 +14,58 @@
 .addColor {fill: #1a7f37;}
 .delColor {fill: #cf222e;}
 .cc {fill: #8c959f;}
+.art-leaf-d {fill: #116329;}
+.art-leaf-m {fill: #1a7f37;}
+.art-leaf-l {fill: #2da44e;}
+.art-trunk-d {fill: #4d2d00;}
+.art-trunk-m {fill: #7d4e00;}
+.art-trunk-l {fill: #9a6700;}
+.art-pot-d {fill: #0550ae;}
+.art-pot-m {fill: #0969da;}
+.art-pot-l {fill: #54aeff;}
+.art-sun {fill: #cf222e;}
 text, tspan {white-space: pre;}
 </style>
 <rect width="1018px" height="551px" fill="#ffffff" rx="15"/>
 <text fill="#24292f" font-size="11.51px" class="ascii">
-<tspan x="15" y="74.98">                                           .-=*#%%@@@@@%%#*.</tspan>
-<tspan x="15" y="87.76">                                       .-*%@@@@@@@@@@@@@@@@+</tspan>
-<tspan x="15" y="100.54">                                    .=#@@@@@@@@@@@@@@@@@@@@%</tspan>
-<tspan x="15" y="113.32">                                  .+@@@@@@@@@@@@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="126.10">                                 +@@@@@@@@@@%%%@@@@@@@@@@@@@</tspan>
-<tspan x="15" y="138.87">                               :%@@@@@@@@+:    .=%@@@@@@@@@%</tspan>
-<tspan x="15" y="151.65">                              =@@@@@@@@%:         *@@@@@@@@*</tspan>
-<tspan x="15" y="164.43">             .:--------=:    *@@@@@@@@@-           %@@@@@@@:</tspan>
-<tspan x="15" y="177.21">          :+%@@@@@@@@@@#.  .%@@@@@@@@@@-           %@@@@@@#</tspan>
-<tspan x="15" y="189.98">        :#@@@@@@@@@@@@=   -@@@@@@@@@@@@%          +@@@@@@@.</tspan>
-<tspan x="15" y="202.76">      .*@@@@@@@@@@@@@-   =@@@@@@@@@@@@@@%=.     :*@@@@@@@:</tspan>
-<tspan x="15" y="215.54">     +@@@@@@@@@@@@@%:   *@@@@@@@@@@@@@@@@@@%###%@@@@@@@@-</tspan>
-<tspan x="15" y="228.32">   =%@@@@@@@@@@@@@#.   #@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%.</tspan>
-<tspan x="15" y="241.10"> :%@@@@@@@@@@@@@@*   .%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+</tspan>
-<tspan x="15" y="253.87"> -%%*+-::::-=+#@+   -@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@*.</tspan>
-<tspan x="15" y="266.65">                   =@@@@@@@@@@@@@@@@@@@@@@@@@@@@%=.</tspan>
-<tspan x="15" y="279.43">                  +@@@@@@@@@@@@@@@@@@@@@@@@@@@*:</tspan>
-<tspan x="15" y="292.21">                 *@@@@@@@@@@@@@@@@@@@@@@@@@#=.</tspan>
-<tspan x="15" y="304.98">               .#@@@@@@@@@@@@@@@@@@@@@@@%=.</tspan>
-<tspan x="15" y="317.76">              .%@@@@@@@@@@@@@@@@@@@@@%+:    -*</tspan>
-<tspan x="15" y="330.54">             :@@@@@@@@@@@@@@@@@@@@%*:    :+%@@</tspan>
-<tspan x="15" y="343.32">            -@@@@@@@@@@@@@@@@@@@*-    :+%@@@@@</tspan>
-<tspan x="15" y="356.10">            :#@@@@@@@@@@@@@@@*-    .=#@@@@@@@@</tspan>
-<tspan x="15" y="368.87">     .-+**:   :#@@@@@@@@@@*-    .=#@@@@@@@@@@@</tspan>
-<tspan x="15" y="381.65">   .*@@@@@%.    -%@@@@@#-.      -@@@@@@@@@@@@%</tspan>
-<tspan x="15" y="394.43">  :@@@@@@-        =%#-.          *@@@@@@@@@@@-</tspan>
-<tspan x="15" y="407.21">  @@@@@@=      .                 :@@@@@@@@@@=</tspan>
-<tspan x="15" y="419.98"> =@@@@@@+     =@%-               .@@@@@@@@#.</tspan>
-<tspan x="15" y="432.76"> *@@@@@@@%*+#@@@@#               :@@@@@@#:</tspan>
-<tspan x="15" y="445.54"> %@@@@@@@@@@@@@@@.               +@@@@%-</tspan>
-<tspan x="15" y="458.32">.@@@@@@@@@@@@@@#:               :@@@@=</tspan>
-<tspan x="15" y="471.10">:@@@@@@@@@@%#+:                 :##+</tspan>
-<tspan x="15" y="483.87">+#*++==--:.</tspan>
+<tspan x="15" y="74.98"></tspan>
+<tspan x="15" y="87.76"></tspan>
+<tspan x="15" y="100.54">                        <tspan class="art-leaf-l">-=-:*#--=-:</tspan> <tspan class="art-leaf-l">:::</tspan>        <tspan class="art-sun">=***=</tspan></tspan>
+<tspan x="15" y="113.32">                    <tspan class="art-leaf-l">=*%%%@@@@@@@@@%%@@@@+*:</tspan>  <tspan class="art-sun">-%@@@@@%-</tspan></tspan>
+<tspan x="15" y="126.10">                   <tspan class="art-leaf-l">+@%%%%%@@@@@@%%@@@@@@@@%</tspan>  <tspan class="art-sun">%@@@@@@@%</tspan></tspan>
+<tspan x="15" y="138.87">                   <tspan class="art-leaf-l">-%%%%%%@@@@@%%%@@@@@@@%-</tspan>  <tspan class="art-sun">#@@@@@@@#</tspan></tspan>
+<tspan x="15" y="151.65">                      <tspan class="art-leaf-l">-=+%@#%@@%%**#%#*%+:-*+**--:</tspan><tspan class="art-sun">%%*</tspan></tspan>
+<tspan x="15" y="164.43">                             <tspan class="art-leaf-l">:</tspan>  <tspan class="art-trunk-l">-#</tspan>  <tspan class="art-leaf-l">%@%@%%%@@@@@@@#=</tspan></tspan>
+<tspan x="15" y="177.21">                                <tspan class="art-trunk-l">+%+</tspan><tspan class="art-leaf-l">#@@%%%@@@@@@@@@@@@:</tspan></tspan>
+<tspan x="15" y="189.98">         <tspan class="art-leaf-l">:-+*+=++=*+**--:</tspan>     <tspan class="art-trunk-l">:#+</tspan>   <tspan class="art-leaf-l">:*#%@@@@@@@@@##=:</tspan></tspan>
+<tspan x="15" y="202.76">       <tspan class="art-leaf-l">=*%%%%%%%%%%%%%%@%#*</tspan> <tspan class="art-trunk-l">:*#:</tspan>        <tspan class="art-leaf-l">-:==++</tspan>  <tspan class="art-leaf-l">.</tspan></tspan>
+<tspan x="15" y="215.54">      <tspan class="art-leaf-m">:</tspan><tspan class="art-leaf-l">##%%%%%%%%%%#%%%%%%#-</tspan><tspan class="art-trunk-l">%=</tspan></tspan>
+<tspan x="15" y="228.32">       <tspan class="art-leaf-m">:</tspan><tspan class="art-leaf-l">+#%%%%#</tspan><tspan class="art-leaf-m">#</tspan><tspan class="art-leaf-l">%%%%%%%%%--</tspan><tspan class="art-trunk-l">##:</tspan></tspan>
+<tspan x="15" y="241.10">           <tspan class="art-leaf-l">:==</tspan><tspan class="art-leaf-m">++:</tspan><tspan class="art-leaf-l">=##+*++-:.</tspan><tspan class="art-trunk-l">+%*</tspan>    <tspan class="art-leaf-l">:++#%#%@#%%%#=+=</tspan></tspan>
+<tspan x="15" y="253.87">                 <tspan class="art-leaf-l">-#%%%#%#%%%=</tspan><tspan class="art-trunk-l">*%+.</tspan><tspan class="art-leaf-l">*%%%%%@@@@%%%%%@@*-</tspan></tspan>
+<tspan x="15" y="266.65">                 <tspan class="art-leaf-l">-#%%%%#</tspan><tspan class="art-leaf-m">##</tspan><tspan class="art-leaf-l">%#+</tspan> <tspan class="art-trunk-l">:#%</tspan><tspan class="art-leaf-l">#%%%@%%@@%%%%%@@@*+</tspan></tspan>
+<tspan x="15" y="279.43">       <tspan class="art-leaf-l">-+#</tspan><tspan class="art-leaf-m">#+##</tspan><tspan class="art-leaf-l">*#%##</tspan><tspan class="art-leaf-m">#</tspan><tspan class="art-leaf-l">###+::-</tspan>     <tspan class="art-trunk-l">+%</tspan><tspan class="art-leaf-l">:#%#*#%%#%%%%%#=</tspan></tspan>
+<tspan x="15" y="292.21">     <tspan class="art-leaf-l">*###</tspan><tspan class="art-leaf-m">######</tspan><tspan class="art-leaf-l">%%%%#</tspan><tspan class="art-leaf-m">###</tspan><tspan class="art-leaf-l">%*</tspan>        <tspan class="art-trunk-l">%%:</tspan> <tspan class="art-leaf-l">:</tspan>  <tspan class="art-leaf-l">.</tspan></tspan>
+<tspan x="15" y="304.98">     <tspan class="art-leaf-l">-#</tspan><tspan class="art-leaf-m">#####</tspan><tspan class="art-leaf-l">#</tspan><tspan class="art-leaf-m">#</tspan><tspan class="art-leaf-l">%%%%#%</tspan><tspan class="art-leaf-m">###</tspan><tspan class="art-leaf-l">#+</tspan>       <tspan class="art-trunk-l">+</tspan><tspan class="art-leaf-l">-++#%%%%#+*-</tspan></tspan>
+<tspan x="15" y="317.76">       <tspan class="art-leaf-m">:--**</tspan><tspan class="art-leaf-l">*###</tspan><tspan class="art-leaf-m">##*#</tspan><tspan class="art-leaf-l">*==</tspan>     <tspan class="art-trunk-l">:=*%#</tspan><tspan class="art-leaf-l">%%%%%%%%%%%%</tspan></tspan>
+<tspan x="15" y="330.54">                   <tspan class="art-trunk-m">-</tspan><tspan class="art-trunk-l">==:</tspan>   <tspan class="art-trunk-l">-*#%+-</tspan> <tspan class="art-leaf-l">:=+*#</tspan><tspan class="art-leaf-m">#</tspan><tspan class="art-leaf-l">#%#*#-</tspan></tspan>
+<tspan x="15" y="343.32">                      <tspan class="art-trunk-l">-+**##=</tspan></tspan>
+<tspan x="15" y="356.10">                         <tspan class="art-trunk-l">##</tspan><tspan class="art-trunk-m">#</tspan><tspan class="art-trunk-l">:</tspan></tspan>
+<tspan x="15" y="368.87">                         <tspan class="art-trunk-l">:*##+</tspan></tspan>
+<tspan x="15" y="381.65">                           <tspan class="art-trunk-l">+%%*</tspan></tspan>
+<tspan x="15" y="394.43">           <tspan class="art-pot-m">.=</tspan><tspan class="art-pot-l">==================================</tspan><tspan class="art-pot-m">=.</tspan></tspan>
+<tspan x="15" y="407.21">           <tspan class="art-pot-l">|=======</tspan><tspan class="art-pot-m">======================</tspan><tspan class="art-pot-l">=======|</tspan></tspan>
+<tspan x="15" y="419.98">            <tspan class="art-pot-d">\##############</tspan><tspan class="art-pot-m">###############</tspan><tspan class="art-pot-l">#####/</tspan></tspan>
+<tspan x="15" y="432.76">             <tspan class="art-pot-m">\#####</tspan><tspan class="art-pot-d">################</tspan><tspan class="art-pot-m">###########/</tspan></tspan>
+<tspan x="15" y="445.54">              <tspan class="art-pot-d">'------------------------------'</tspan></tspan>
+<tspan x="15" y="458.32">                <tspan class="art-pot-d">[##]</tspan>                    <tspan class="art-pot-m">[##]</tspan></tspan>
+<tspan x="15" y="471.10"></tspan>
+<tspan x="15" y="483.87"></tspan>
 </text>
 <text fill="#24292f" font-size="16px">
 <tspan x="447" y="31"><tspan class="title">soroush@eghdami</tspan> -————————————————————————————————————————-</tspan>
 <tspan x="447" y="51"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..................................</tspan><tspan class="cc"> </tspan><tspan class="value">Windows 11, Linux</tspan></tspan>
-<tspan x="447" y="71"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> </tspan><tspan class="cc">......................</tspan><tspan class="cc"> </tspan><tspan class="value" id="age_data">1 year, 8 months, 25 days</tspan></tspan>
+<tspan x="447" y="71"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> </tspan><tspan class="cc">......................</tspan><tspan class="cc"> </tspan><tspan class="value" id="age_data">1 year, 8 months, 26 days</tspan></tspan>
 <tspan x="447" y="91"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..........................</tspan><tspan class="cc"> </tspan><tspan class="value">404: Location Not Found</tspan></tspan>
 <tspan x="447" y="111"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.......................</tspan><tspan class="cc"> </tspan><tspan class="value">Python Backend Developer</tspan></tspan>
 <tspan x="447" y="131"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..................................</tspan><tspan class="cc"> </tspan><tspan class="value">VS Code, PyCharm</tspan></tspan>
@@ -74,9 +84,9 @@ text, tspan {white-space: pre;}
 <tspan x="447" y="391"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> </tspan><tspan class="cc">................................</tspan><tspan class="cc"> </tspan><tspan class="value">Soroush-Eghdami</tspan></tspan>
 <tspan x="447" y="411" class="cc">.</tspan>
 <tspan x="447" y="431">- GitHub Stats -—————————————————————————————————————————-</tspan>
-<tspan x="447" y="451"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="repo_data_dots">........</tspan><tspan class="cc"> </tspan><tspan class="value" id="repo_data">30</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">1</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="star_data_dots">........</tspan><tspan class="cc"> </tspan><tspan class="value" id="star_data">45</tspan></tspan>
-<tspan x="447" y="471"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="commit_data_dots">.............</tspan><tspan class="cc"> </tspan><tspan class="value" id="commit_data">564</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="follower_data_dots">............</tspan><tspan class="cc"> </tspan><tspan class="value" id="follower_data">150</tspan></tspan>
-<tspan x="447" y="491"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="loc_data_dots">.........</tspan><tspan class="cc"> </tspan><tspan class="value" id="loc_data">541,202</tspan> ( <tspan class="addColor" id="loc_add">639,197</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">97,995</tspan><tspan class="delColor">--</tspan> )</tspan>
+<tspan x="447" y="451"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="repo_data_dots">........</tspan><tspan class="cc"> </tspan><tspan class="value" id="repo_data">28</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">--</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="star_data_dots">.......</tspan><tspan class="cc"> </tspan><tspan class="value" id="star_data">45</tspan></tspan>
+<tspan x="447" y="471"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="commit_data_dots">.............</tspan><tspan class="cc"> </tspan><tspan class="value" id="commit_data">--</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="follower_data_dots">.............</tspan><tspan class="cc"> </tspan><tspan class="value" id="follower_data">150</tspan></tspan>
+<tspan x="447" y="491"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="loc_data_dots">.......................</tspan><tspan class="cc"> </tspan><tspan class="value" id="loc_data">--</tspan> ( <tspan class="addColor" id="loc_add">--</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">--</tspan><tspan class="delColor">--</tspan> )</tspan>
 <tspan x="447" y="531"><tspan class="key">&gt; </tspan><tspan class="value">█<animate attributeName="opacity" values="1;0" dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></tspan></tspan>
 </text>
 </svg>

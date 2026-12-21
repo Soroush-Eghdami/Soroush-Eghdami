@@ -1,8 +1,8 @@
 # Refreshes the neofetch-style profile card (dark_mode.svg / light_mode.svg),
 # the pixel link buttons (link_*.svg) and the Pac-Man contribution board
 # (pacman_*.svg). today.py fetches the GitHub stats and public contribution
-# calendar, picks a random ASCII artwork from assets/ascii/ and rebuilds every
-# SVG from scratch.
+# calendar, uses the fixed coloured bonsai artwork in assets/ascii/ and rebuilds
+# every SVG from scratch.
 name: Update Profile Card
 
 on:

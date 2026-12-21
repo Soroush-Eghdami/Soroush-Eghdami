@@ -6,7 +6,7 @@ Outputs:
     link_<name>_<theme>.svg              pixel link buttons
     pacman_<theme>.svg                   animated contribution calendar
 
-A random ASCII artwork from assets/ascii/ is picked on each run.
+A fixed, coloured bonsai ASCII artwork from assets/ascii/ is used on the card.
 """
 
 from __future__ import annotations
@@ -15,7 +15,6 @@ import datetime as dt
 import html
 import json
 import os
-import random
 import re
 import time
 import urllib.error
@@ -92,11 +91,19 @@ THEMES = {
         "bg": "#161b22", "fg": "#c9d1d9", "art": "#c9d1d9",
         "key": "#F76E0A", "value": "#a5d6ff",
         "add": "#3fb950", "del": "#f85149", "dots": "#616e7f",
+        "art_leaf_d": "#238636", "art_leaf_m": "#3fb950", "art_leaf_l": "#56d364",
+        "art_trunk_d": "#9e6a03", "art_trunk_m": "#bb8009", "art_trunk_l": "#e3b341",
+        "art_pot_d": "#1f6feb", "art_pot_m": "#388bfd", "art_pot_l": "#79c0ff",
+        "art_sun": "#f85149",
     },
     "light": {
         "bg": "#ffffff", "fg": "#24292f", "art": "#24292f",
         "key": "#bc4c00", "value": "#0550ae",
         "add": "#1a7f37", "del": "#cf222e", "dots": "#8c959f",
+        "art_leaf_d": "#116329", "art_leaf_m": "#1a7f37", "art_leaf_l": "#2da44e",
+        "art_trunk_d": "#4d2d00", "art_trunk_m": "#7d4e00", "art_trunk_l": "#9a6700",
+        "art_pot_d": "#0550ae", "art_pot_m": "#0969da", "art_pot_l": "#54aeff",
+        "art_sun": "#cf222e",
     },
 }
 
@@ -479,44 +486,48 @@ def fetch_all(token: str | None) -> tuple[dict[str, int | None], dict, dt.date |
 # ASCII art
 # ---------------------------------------------------------------------------
 
-def previous_art_lines() -> list[str] | None:
-    """Read the art currently baked into dark_mode.svg, if any."""
-    path = ROOT / "dark_mode.svg"
-    if not path.exists():
-        return None
-    try:
-        svg = path.read_text(encoding="utf-8")
-        root = ET.fromstring(svg.split("?>", 1)[-1])
-    except Exception:
-        return None
-    for el in root.iter():
-        if el.tag.split("}")[-1] == "text" and el.attrib.get("class") == "ascii":
-            return [child.text or "" for child in el]
-    return None
+# Colour codes used by assets/ascii/bonsai.colors.txt (same shape as bonsai.txt).
+ART_COLOR_CODES = {
+    "1": "art-leaf-d", "2": "art-leaf-m", "3": "art-leaf-l",
+    "4": "art-trunk-d", "5": "art-trunk-m", "6": "art-trunk-l",
+    "7": "art-pot-d", "8": "art-pot-m", "9": "art-pot-l",
+    "s": "art-sun",
+}
 
 
-def load_ascii_art() -> tuple[list[str], str]:
-    files = sorted(ASCII_DIR.glob("*.txt"))
-    if not files:
-        raise SystemExit(f"No ASCII art files found in {ASCII_DIR}")
-    pieces: list[tuple[str, list[str]]] = []
-    for path in files:
-        lines = path.read_text(encoding="utf-8-sig").split("\n")
-        filled = [i for i, line in enumerate(lines) if line.strip()]
-        if not filled:
-            continue
-        body = [line.rstrip() for line in lines[filled[0]:filled[-1] + 1]]
-        indent = min(len(line) - len(line.lstrip(" ")) for line in body if line.strip())
-        pieces.append((path.stem, [line[indent:] for line in body]))
-    if not pieces:
-        raise SystemExit(f"No usable ASCII art files found in {ASCII_DIR}")
+def _read_art_lines(path: Path) -> list[str]:
+    lines = path.read_text(encoding="utf-8-sig").split("\n")
+    if lines and lines[-1] == "":
+        lines.pop()
+    return lines
 
-    # Prefer a different piece from the one currently shown, so each rebuild
-    # visibly changes the card even though the draw remains random.
-    previous = previous_art_lines()
-    fresh = [piece for piece in pieces if piece[1] != previous]
-    name, lines = random.SystemRandom().choice(fresh or pieces)
-    return lines, name
+
+def load_ascii_art() -> tuple[list[list[tuple[str, str]]], str]:
+    art_path = ASCII_DIR / "bonsai.txt"
+    color_path = ASCII_DIR / "bonsai.colors.txt"
+    if not art_path.exists() or not color_path.exists():
+        raise SystemExit(f"Missing bonsai ASCII art in {ASCII_DIR}")
+    art_lines = _read_art_lines(art_path)
+    color_lines = _read_art_lines(color_path)
+    if len(art_lines) != len(color_lines):
+        raise SystemExit("bonsai.txt and bonsai.colors.txt must have the same number of lines")
+    width = max([len(line) for line in art_lines] + [len(line) for line in color_lines])
+    rows: list[list[tuple[str, str]]] = []
+    for r, (line, codes) in enumerate(zip(art_lines, color_lines), 1):
+        line = line.ljust(width)
+        codes = codes.ljust(width, ".")
+        row: list[tuple[str, str]] = []
+        for ch, code in zip(line, codes):
+            if ch == " ":
+                row.append((ch, ""))
+                continue
+            if code not in ART_COLOR_CODES and code not in ". ":
+                raise SystemExit(
+                    f"Unknown bonsai colour code {code!r} on line {r} of {color_path.name}"
+                )
+            row.append((ch, ART_COLOR_CODES.get(code, "")))
+        rows.append(row)
+    return rows, "bonsai"
 
 
 # ---------------------------------------------------------------------------
@@ -671,7 +682,7 @@ def build_panel(x: int, y0: float, stats: dict[str, str], age_text: str) -> tupl
     return out, len(rows) + 2
 
 
-def build_card(theme_name: str, art: list[str], stats: dict[str, str], age_text: str) -> str:
+def build_card(theme_name: str, art: list[list[tuple[str, str]]], stats: dict[str, str], age_text: str) -> str:
     c = THEMES[theme_name]
     art_cols = max(len(line) for line in art)
     art_font, art_line = art_metrics(art_cols)
@@ -690,8 +701,26 @@ def build_card(theme_name: str, art: list[str], stats: dict[str, str], age_text:
     width = int(panel_x + PANEL_COLS * PANEL_FONT * ADVANCE + MARGIN)
     height = round(2 * axis)
 
+    def art_row(cells: list[tuple[str, str]]) -> str:
+        end = len(cells)
+        while end and cells[end - 1][0] == " ":
+            end -= 1
+        runs: list[tuple[str, str]] = []
+        for ch, cls in cells[:end]:
+            if runs and runs[-1][0] == cls:
+                runs[-1] = (cls, runs[-1][1] + ch)
+            else:
+                runs.append((cls, ch))
+        parts: list[str] = []
+        for cls, text in runs:
+            if cls:
+                parts.append(f'<tspan class="{cls}">{esc(text)}</tspan>')
+            else:
+                parts.append(esc(text))
+        return "".join(parts)
+
     art_tspans = "\n".join(
-        f'<tspan x="{MARGIN}" y="{art_y0 + i * art_line:.2f}">{esc(line)}</tspan>'
+        f'<tspan x="{MARGIN}" y="{art_y0 + i * art_line:.2f}">{art_row(line)}</tspan>'
         for i, line in enumerate(art)
     )
 
@@ -711,6 +740,16 @@ def build_card(theme_name: str, art: list[str], stats: dict[str, str], age_text:
 .addColor {{fill: {c['add']};}}
 .delColor {{fill: {c['del']};}}
 .cc {{fill: {c['dots']};}}
+.art-leaf-d {{fill: {c['art_leaf_d']};}}
+.art-leaf-m {{fill: {c['art_leaf_m']};}}
+.art-leaf-l {{fill: {c['art_leaf_l']};}}
+.art-trunk-d {{fill: {c['art_trunk_d']};}}
+.art-trunk-m {{fill: {c['art_trunk_m']};}}
+.art-trunk-l {{fill: {c['art_trunk_l']};}}
+.art-pot-d {{fill: {c['art_pot_d']};}}
+.art-pot-m {{fill: {c['art_pot_m']};}}
+.art-pot-l {{fill: {c['art_pot_l']};}}
+.art-sun {{fill: {c['art_sun']};}}
 text, tspan {{white-space: pre;}}
 </style>
 <rect width="{width}px" height="{height}px" fill="{c['bg']}" rx="15"/>
@@ -1346,7 +1385,8 @@ def main() -> None:
     age_text = uptime(BIRTHDAY if BIRTHDAY is not None else created_at)
 
     art, art_name = load_ascii_art()
-    print(f"ASCII art: {art_name} ({len(art)} lines, {max(len(l) for l in art)} cols)")
+    cols = max(len(line) for line in art)
+    print(f"ASCII art: {art_name} ({len(art)} lines, {cols} cols)")
     print(f"Uptime   : {age_text}")
     print(f"Calendar : {len(calendar['weeks'])} weeks, {calendar['total']} contributions")
 
