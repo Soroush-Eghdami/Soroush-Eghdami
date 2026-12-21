@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <?xml version='1.0' encoding='UTF-8'?>
 <svg xmlns="http://www.w3.org/2000/svg" width="1018px" height="551px"
      font-family="ConsolasFallback,Consolas,Menlo,monospace">
@@ -75,3 +76,84 @@ text, tspan {white-space: pre;}
 <tspan x="447" y="531"><tspan class="key">&gt; </tspan><tspan class="value">█<animate attributeName="opacity" values="1;0" dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></tspan></tspan>
 </text>
 </svg>
+=======
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="568" viewBox="0 0 900 568" role="img" aria-labelledby="card-title card-desc">
+<title id="card-title">Soroush Eghdami — developer profile card</title>
+<desc id="card-desc">Neofetch-style profile card with an ASCII portrait, tech stack, current focus and live GitHub statistics.</desc>
+<style>.mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }</style>
+<defs><clipPath id="card-clip"><rect x="0" y="0" width="900" height="568" rx="18"/></clipPath><linearGradient id="art-grad" gradientUnits="userSpaceOnUse" x1="38" y1="108" x2="326" y2="504"><stop offset="0" stop-color="#ffd9a0"/><stop offset="1" stop-color="#ff8a5b"/></linearGradient><radialGradient id="art-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff9e64" stop-opacity="0.16"/><stop offset="1" stop-color="#ff9e64" stop-opacity="0"/></radialGradient></defs>
+<g clip-path="url(#card-clip)">
+<rect width="900" height="568" fill="#0d1117"/>
+<ellipse cx="185" cy="300" rx="205" ry="235" fill="url(#art-glow)"/>
+<rect width="900" height="38" fill="#161b22"/>
+<line x1="0" y1="38" x2="900" y2="38" stroke="#30363d" stroke-width="1"/>
+<circle cx="22" cy="19" r="5.2" fill="#ff5f57"/>
+<circle cx="41" cy="19" r="5.2" fill="#febc2e"/>
+<circle cx="60" cy="19" r="5.2" fill="#28c840"/>
+<text x="450" y="23.5" text-anchor="middle" class="mono" font-size="12" fill="#8b949e">soroush@github: ~/profile</text>
+<text x="38" y="74" class="mono" font-size="21" font-weight="700"><tspan fill="#ffa657">soroush</tspan><tspan fill="#8b949e">@</tspan><tspan fill="#79c0ff">github</tspan></text>
+<text x="862" y="73" text-anchor="end" class="mono" font-size="11.5" fill="#8b949e">auto-updated daily</text>
+<line x1="38" y1="90" x2="862" y2="90" stroke="#30363d" stroke-width="1"/>
+<text x="38" y="122.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">             .:::::-----::..            </text>
+<text x="38" y="137.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">         .::::----:==-==-===-:.         </text>
+<text x="38" y="153.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">      .:::-::------=+==+-++==-==:       </text>
+<text x="38" y="168.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">    .---::--:---=--+**++=++==-=+--:     </text>
+<text x="38" y="184.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">   .-----:----=-==-+%*++=+**===+---:    </text>
+<text x="38" y="199.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">  :--===-:==-=====-=##*+++**+==+=----.  </text>
+<text x="38" y="215.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve"> .-:-+-..  .:-++++=+#***+++*+==+=-=---  </text>
+<text x="38" y="230.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve"> :--=:        :+*+=+%#*++**++==+=-=--=: </text>
+<text x="38" y="246.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">..-=-      :.  -#*+**##++++++==+=-=--==.</text>
+<text x="38" y="261.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">. ===.    .:. .+%#***#*+**+++==+=-=-===:</text>
+<text x="38" y="277.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">. . .:  .:.-**#%%%*###****+++==+=-=====-</text>
+<text x="38" y="292.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">:.     .-#==%@@@@%#%#%##**+=---==-===++-</text>
+<text x="38" y="308.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">...       +%@%#@+------=*+==:.--=-===++=</text>
+<text x="38" y="323.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">. .        %@- #=.=-:..:=..=..--:::.::--</text>
+<text x="38" y="339.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">.          .=: +-:=-:..-=  -=-:-:==:...:</text>
+<text x="38" y="354.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">. ..        ==:.   ....:-   -=...--:....</text>
+<text x="38" y="370.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve"> . .-.      :*=+==-:. .:-:::-..:....... </text>
+<text x="38" y="385.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve"> .   -       :-#@#=*%+-+- ::..       .. </text>
+<text x="38" y="401.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">  .  ..       .:----==-++----:..     .  </text>
+<text x="38" y="416.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">   .  .          :+=---+*=-==---::...   </text>
+<text x="38" y="432.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">    ..           :=+===+*===----:::.    </text>
+<text x="38" y="447.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">      .            ...:----=----::      </text>
+<text x="38" y="463.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">       ....                  ...        </text>
+<text x="38" y="478.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">          ..                            </text>
+<text x="38" y="494.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">              ....    ...               </text>
+<text x="38" y="526" class="mono" font-size="11" fill="#8b949e"># ASCII portrait · GitHub avatar</text>
+<text x="372" y="122.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">OS</tspan><tspan fill="#8b949e" font-weight="400"> ........................................ </tspan><tspan fill="#e6edf3" font-weight="600">Windows 11 · Linux</tspan></text>
+<text x="372" y="144.4" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Shell</tspan><tspan fill="#8b949e" font-weight="400"> ...................................... </tspan><tspan fill="#e6edf3" font-weight="600">Bash · PowerShell</tspan></text>
+<text x="372" y="166.8" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Uptime</tspan><tspan fill="#8b949e" font-weight="400"> ............................. </tspan><tspan fill="#e6edf3" font-weight="600">1 year, 8 months, 25 days</tspan></text>
+<text x="372" y="189.2" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Role</tspan><tspan fill="#8b949e" font-weight="400"> ................................ </tspan><tspan fill="#e6edf3" font-weight="600">Python Backend Developer</tspan></text>
+<text x="372" y="211.6" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Focus</tspan><tspan fill="#8b949e" font-weight="400"> ................................. </tspan><tspan fill="#e6edf3" font-weight="600">AI-powered RAG systems</tspan></text>
+<text x="372" y="234.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Stack</tspan><tspan fill="#8b949e" font-weight="400"> ............... </tspan><tspan fill="#e6edf3" font-weight="600">Python · Django · DRF · FastAPI · Docker</tspan></text>
+<text x="372" y="256.4" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Data</tspan><tspan fill="#8b949e" font-weight="400"> .................... </tspan><tspan fill="#e6edf3" font-weight="600">PostgreSQL · MongoDB · MySQL · Redis</tspan></text>
+<text x="372" y="278.8" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Study</tspan><tspan fill="#8b949e" font-weight="400"> ..................... </tspan><tspan fill="#e6edf3" font-weight="600">Computer Engineering · OS · Vision</tspan></text>
+<text x="372" y="301.2" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">IDE</tspan><tspan fill="#8b949e" font-weight="400"> .................................................. </tspan><tspan fill="#e6edf3" font-weight="600">VS Code</tspan></text>
+<text x="372" y="323.6" class="mono" font-size="13" xml:space="preserve"><tspan fill="#ffa657" font-weight="700">Hobbies</tspan><tspan fill="#8b949e" font-weight="400"> .................. </tspan><tspan fill="#e6edf3" font-weight="600">Coffee · Clean APIs · Side projects</tspan></text>
+<text x="372" y="364" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="#79c0ff">GITHUB STATS</text>
+<line x1="486" y1="360" x2="862" y2="360" stroke="#30363d" stroke-width="1"/>
+<text x="372" y="390.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#79c0ff" font-weight="700">Repos</tspan><tspan fill="#8b949e" font-weight="400"> ..................................................... </tspan><tspan fill="#e6edf3" font-weight="600">30</tspan></text>
+<text x="372" y="413.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#79c0ff" font-weight="700">Stars</tspan><tspan fill="#8b949e" font-weight="400"> ..................................................... </tspan><tspan fill="#e6edf3" font-weight="600">45</tspan></text>
+<text x="372" y="436.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#79c0ff" font-weight="700">Followers</tspan><tspan fill="#8b949e" font-weight="400"> ................................................ </tspan><tspan fill="#e6edf3" font-weight="600">150</tspan></text>
+<text x="372" y="459.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#79c0ff" font-weight="700">Commits (yr)</tspan><tspan fill="#8b949e" font-weight="400"> ............................................. </tspan><tspan fill="#e6edf3" font-weight="600">430</tspan></text>
+<text x="372" y="482.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#79c0ff" font-weight="700">Lines of Code</tspan><tspan fill="#8b949e" font-weight="400"> ........................................ </tspan><tspan fill="#e6edf3" font-weight="600">734,565</tspan></text>
+<rect x="372" y="508" width="55" height="9" rx="2.5" fill="#f7768e"/>
+<rect x="433" y="508" width="55" height="9" rx="2.5" fill="#ff9e64"/>
+<rect x="494" y="508" width="55" height="9" rx="2.5" fill="#e0af68"/>
+<rect x="555" y="508" width="55" height="9" rx="2.5" fill="#9ece6a"/>
+<rect x="616" y="508" width="55" height="9" rx="2.5" fill="#7aa2f7"/>
+<rect x="677" y="508" width="55" height="9" rx="2.5" fill="#bb9af7"/>
+<rect x="738" y="508" width="55" height="9" rx="2.5" fill="#7dcfff"/>
+<rect x="799" y="508" width="55" height="9" rx="2.5" fill="#c0caf5"/>
+<rect x="372" y="523" width="55" height="9" rx="2.5" fill="#ff5f7a"/>
+<rect x="433" y="523" width="55" height="9" rx="2.5" fill="#ffb86c"/>
+<rect x="494" y="523" width="55" height="9" rx="2.5" fill="#f4d35e"/>
+<rect x="555" y="523" width="55" height="9" rx="2.5" fill="#b9f27c"/>
+<rect x="616" y="523" width="55" height="9" rx="2.5" fill="#8ab4ff"/>
+<rect x="677" y="523" width="55" height="9" rx="2.5" fill="#d0a9ff"/>
+<rect x="738" y="523" width="55" height="9" rx="2.5" fill="#9be7ff"/>
+<rect x="799" y="523" width="55" height="9" rx="2.5" fill="#e6edf3"/>
+</g>
+<rect x="0.75" y="0.75" width="898.5" height="566.5" rx="18" fill="none" stroke="#30363d" stroke-width="1.5"/>
+</svg>
+>>>>>>> c7c34180c0f1c28bd423c5e9c35a335faa8077da
