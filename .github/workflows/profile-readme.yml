@@ -1,48 +1,64 @@
-name: Update profile card
+# Refreshes the neofetch-style profile card (dark_mode.svg / light_mode.svg),
+# the pixel link buttons (link_*.svg) and the Pac-Man contribution board
+# (pacman_*.svg). today.py fetches the GitHub stats and public contribution
+# calendar, picks a random ASCII artwork from assets/ascii/ and rebuilds every
+# SVG from scratch.
+name: Update Profile Card
 
 on:
+  # Refresh the numbers once a day.
   schedule:
-    - cron: "0 3 * * *" # Runs once daily at 03:00 UTC
-  workflow_dispatch: # Lets you run it manually from the Actions tab
+    - cron: "0 5 * * *"
+
+  workflow_dispatch:
+
+  # Rebuild immediately when the art or the generator changes, but not on
+  # every unrelated push.
   push:
+    branches: [main]
     paths:
+      - "assets/**"
       - "today.py"
-      - "photo.jpg"
       - ".github/workflows/profile-readme.yml"
 
 permissions:
   contents: write
 
+concurrency:
+  group: profile-card
+  cancel-in-progress: false
+
 jobs:
-  update-card:
+  build:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
 
-      - name: Install Pillow
-        run: pip install pillow
-
-      - name: Draw profile card
+      - name: Build profile graphics
         env:
-          TOKEN: ${{ secrets.STATS_TOKEN }}
+          # A PAT with read:user is needed for private contribution counts;
+          # without it the built-in token still covers all public figures.
+          TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
         run: python today.py
 
       - name: Commit and push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dark_mode.svg light_mode.svg
+          git add dark_mode.svg light_mode.svg link_*.svg pacman_*.svg
           if git diff --cached --quiet; then
             echo "No changes to commit."
             exit 0
           fi
-          git commit -m "Update profile card"
-          git pull --rebase origin main
+          git commit -m "chore: refresh profile graphics"
+          git pull --rebase --autostash origin main
           git push

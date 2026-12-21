@@ -1,79 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="568" viewBox="0 0 900 568" role="img" aria-labelledby="card-title card-desc">
-<title id="card-title">Soroush Eghdami — developer profile card</title>
-<desc id="card-desc">Neofetch-style profile card with an ASCII portrait, tech stack, current focus and live GitHub statistics.</desc>
-<style>.mono { font-family: ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Menlo, Consolas, 'Liberation Mono', monospace; white-space: pre; }</style>
-<defs><clipPath id="card-clip"><rect x="0" y="0" width="900" height="568" rx="18"/></clipPath><linearGradient id="art-grad" gradientUnits="userSpaceOnUse" x1="38" y1="108" x2="326" y2="504"><stop offset="0" stop-color="#c2410c"/><stop offset="1" stop-color="#7c2d12"/></linearGradient><radialGradient id="art-glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#fb923c" stop-opacity="0.10"/><stop offset="1" stop-color="#fb923c" stop-opacity="0"/></radialGradient></defs>
-<g clip-path="url(#card-clip)">
-<rect width="900" height="568" fill="#ffffff"/>
-<ellipse cx="185" cy="300" rx="205" ry="235" fill="url(#art-glow)"/>
-<rect width="900" height="38" fill="#f6f8fa"/>
-<line x1="0" y1="38" x2="900" y2="38" stroke="#d0d7de" stroke-width="1"/>
-<circle cx="22" cy="19" r="5.2" fill="#ff5f57"/>
-<circle cx="41" cy="19" r="5.2" fill="#febc2e"/>
-<circle cx="60" cy="19" r="5.2" fill="#28c840"/>
-<text x="450" y="23.5" text-anchor="middle" class="mono" font-size="12" fill="#656d76">soroush@github: ~/profile</text>
-<text x="38" y="74" class="mono" font-size="21" font-weight="700"><tspan fill="#bc4c00">soroush</tspan><tspan fill="#656d76">@</tspan><tspan fill="#0969da">github</tspan></text>
-<text x="862" y="73" text-anchor="end" class="mono" font-size="11.5" fill="#656d76">auto-updated daily</text>
-<line x1="38" y1="90" x2="862" y2="90" stroke="#d0d7de" stroke-width="1"/>
-<text x="38" y="122.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">             .:::::-----::..            </text>
-<text x="38" y="137.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">         .::::----:==-==-===-:.         </text>
-<text x="38" y="153.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">      .:::-::------=+==+-++==-==:       </text>
-<text x="38" y="168.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">    .---::--:---=--+**++=++==-=+--:     </text>
-<text x="38" y="184.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">   .-----:----=-==-+%*++=+**===+---:    </text>
-<text x="38" y="199.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">  :--===-:==-=====-=##*+++**+==+=----.  </text>
-<text x="38" y="215.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve"> .-:-+-..  .:-++++=+#***+++*+==+=-=---  </text>
-<text x="38" y="230.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve"> :--=:        :+*+=+%#*++**++==+=-=--=: </text>
-<text x="38" y="246.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">..-=-      :.  -#*+**##++++++==+=-=--==.</text>
-<text x="38" y="261.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">. ===.    .:. .+%#***#*+**+++==+=-=-===:</text>
-<text x="38" y="277.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">. . .:  .:.-**#%%%*###****+++==+=-=====-</text>
-<text x="38" y="292.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">:.     .-#==%@@@@%#%#%##**+=---==-===++-</text>
-<text x="38" y="308.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">...       +%@%#@+------=*+==:.--=-===++=</text>
-<text x="38" y="323.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">. .        %@- #=.=-:..:=..=..--:::.::--</text>
-<text x="38" y="339.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">.          .=: +-:=-:..-=  -=-:-:==:...:</text>
-<text x="38" y="354.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">. ..        ==:.   ....:-   -=...--:....</text>
-<text x="38" y="370.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve"> . .-.      :*=+==-:. .:-:::-..:....... </text>
-<text x="38" y="385.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve"> .   -       :-#@#=*%+-+- ::..       .. </text>
-<text x="38" y="401.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">  .  ..       .:----==-++----:..     .  </text>
-<text x="38" y="416.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">   .  .          :+=---+*=-==---::...   </text>
-<text x="38" y="432.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">    ..           :=+===+*===----:::.    </text>
-<text x="38" y="447.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">      .            ...:----=----::      </text>
-<text x="38" y="463.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">       ....                  ...        </text>
-<text x="38" y="478.5" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">          ..                            </text>
-<text x="38" y="494.0" class="mono" font-size="12" font-weight="500" fill="url(#art-grad)" xml:space="preserve">              ....    ...               </text>
-<text x="38" y="526" class="mono" font-size="11" fill="#656d76"># ASCII portrait · GitHub avatar</text>
-<text x="372" y="122.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">OS</tspan><tspan fill="#656d76" font-weight="400"> ........................................ </tspan><tspan fill="#1f2328" font-weight="600">Windows 11 · Linux</tspan></text>
-<text x="372" y="144.4" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">Shell</tspan><tspan fill="#656d76" font-weight="400"> ...................................... </tspan><tspan fill="#1f2328" font-weight="600">Bash · PowerShell</tspan></text>
-<text x="372" y="166.8" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">Uptime</tspan><tspan fill="#656d76" font-weight="400"> ............................. </tspan><tspan fill="#1f2328" font-weight="600">1 year, 8 months, 25 days</tspan></text>
-<text x="372" y="189.2" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">Role</tspan><tspan fill="#656d76" font-weight="400"> ................................ </tspan><tspan fill="#1f2328" font-weight="600">Python Backend Developer</tspan></text>
-<text x="372" y="211.6" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">Focus</tspan><tspan fill="#656d76" font-weight="400"> ................................. </tspan><tspan fill="#1f2328" font-weight="600">AI-powered RAG systems</tspan></text>
-<text x="372" y="234.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">Stack</tspan><tspan fill="#656d76" font-weight="400"> ............... </tspan><tspan fill="#1f2328" font-weight="600">Python · Django · DRF · FastAPI · Docker</tspan></text>
-<text x="372" y="256.4" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">Data</tspan><tspan fill="#656d76" font-weight="400"> .................... </tspan><tspan fill="#1f2328" font-weight="600">PostgreSQL · MongoDB · MySQL · Redis</tspan></text>
-<text x="372" y="278.8" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">Study</tspan><tspan fill="#656d76" font-weight="400"> ..................... </tspan><tspan fill="#1f2328" font-weight="600">Computer Engineering · OS · Vision</tspan></text>
-<text x="372" y="301.2" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">IDE</tspan><tspan fill="#656d76" font-weight="400"> .................................................. </tspan><tspan fill="#1f2328" font-weight="600">VS Code</tspan></text>
-<text x="372" y="323.6" class="mono" font-size="13" xml:space="preserve"><tspan fill="#bc4c00" font-weight="700">Hobbies</tspan><tspan fill="#656d76" font-weight="400"> .................. </tspan><tspan fill="#1f2328" font-weight="600">Coffee · Clean APIs · Side projects</tspan></text>
-<text x="372" y="364" class="mono" font-size="12" font-weight="700" letter-spacing="1.2" fill="#0969da">GITHUB STATS</text>
-<line x1="486" y1="360" x2="862" y2="360" stroke="#d0d7de" stroke-width="1"/>
-<text x="372" y="390.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#0969da" font-weight="700">Repos</tspan><tspan fill="#656d76" font-weight="400"> .................................................... </tspan><tspan fill="#1f2328" font-weight="600">...</tspan></text>
-<text x="372" y="413.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#0969da" font-weight="700">Stars</tspan><tspan fill="#656d76" font-weight="400"> .................................................... </tspan><tspan fill="#1f2328" font-weight="600">...</tspan></text>
-<text x="372" y="436.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#0969da" font-weight="700">Followers</tspan><tspan fill="#656d76" font-weight="400"> ................................................ </tspan><tspan fill="#1f2328" font-weight="600">...</tspan></text>
-<text x="372" y="459.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#0969da" font-weight="700">Commits (yr)</tspan><tspan fill="#656d76" font-weight="400"> ............................................. </tspan><tspan fill="#1f2328" font-weight="600">...</tspan></text>
-<text x="372" y="482.0" class="mono" font-size="13" xml:space="preserve"><tspan fill="#0969da" font-weight="700">Lines of Code</tspan><tspan fill="#656d76" font-weight="400"> ............................................ </tspan><tspan fill="#1f2328" font-weight="600">...</tspan></text>
-<rect x="372" y="508" width="55" height="9" rx="2.5" fill="#cf222e"/>
-<rect x="433" y="508" width="55" height="9" rx="2.5" fill="#bc4c00"/>
-<rect x="494" y="508" width="55" height="9" rx="2.5" fill="#9a6700"/>
-<rect x="555" y="508" width="55" height="9" rx="2.5" fill="#116329"/>
-<rect x="616" y="508" width="55" height="9" rx="2.5" fill="#0969da"/>
-<rect x="677" y="508" width="55" height="9" rx="2.5" fill="#8250df"/>
-<rect x="738" y="508" width="55" height="9" rx="2.5" fill="#1b7c83"/>
-<rect x="799" y="508" width="55" height="9" rx="2.5" fill="#57606a"/>
-<rect x="372" y="523" width="55" height="9" rx="2.5" fill="#e5534b"/>
-<rect x="433" y="523" width="55" height="9" rx="2.5" fill="#fb8500"/>
-<rect x="494" y="523" width="55" height="9" rx="2.5" fill="#bf8700"/>
-<rect x="555" y="523" width="55" height="9" rx="2.5" fill="#2da44e"/>
-<rect x="616" y="523" width="55" height="9" rx="2.5" fill="#218bff"/>
-<rect x="677" y="523" width="55" height="9" rx="2.5" fill="#a475f9"/>
-<rect x="738" y="523" width="55" height="9" rx="2.5" fill="#3192aa"/>
-<rect x="799" y="523" width="55" height="9" rx="2.5" fill="#24292f"/>
-</g>
-<rect x="0.75" y="0.75" width="898.5" height="566.5" rx="18" fill="none" stroke="#d0d7de" stroke-width="1.5"/>
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1018px" height="551px"
+     font-family="ConsolasFallback,Consolas,Menlo,monospace">
+<style>
+@font-face {
+  src: local('Consolas'), local('Consolas Bold');
+  font-family: 'ConsolasFallback';
+  font-display: swap;
+  size-adjust: 109%;
+}
+.key {fill: #bc4c00;}
+.value {fill: #0550ae;}
+.title {fill: #bc4c00; font-weight: bold;}
+.addColor {fill: #1a7f37;}
+.delColor {fill: #cf222e;}
+.cc {fill: #8c959f;}
+text, tspan {white-space: pre;}
+</style>
+<rect width="1018px" height="551px" fill="#ffffff" rx="15"/>
+<text fill="#24292f" font-size="11.51px" class="ascii">
+<tspan x="15" y="106.93">..........:::::::::::::::::::::::----+-----:::::::::::::::::</tspan>
+<tspan x="15" y="119.71">.........::::::::::::::::::::--------=%==-----::::::::::::::</tspan>
+<tspan x="15" y="132.48">........:::::::::::::::::::---------==+#==------::::::::::::</tspan>
+<tspan x="15" y="145.26">.......::::::::::::::::::----------=@+# @#=------:::::::::::</tspan>
+<tspan x="15" y="158.04">......:::::::::::::::::----------===#    %==------::::::::::</tspan>
+<tspan x="15" y="170.82">......:::::::::::::::--------++*=+@**#  #*@+%===#--:::::::::</tspan>
+<tspan x="15" y="183.60">.....:::::::::::::----------==#  @          @+@@*=--::::::::</tspan>
+<tspan x="15" y="196.37">.....:::::::::::-----------=++@               @#=----:::::::</tspan>
+<tspan x="15" y="209.15">....:::::::------#==========+@                  +=---:::::::</tspan>
+<tspan x="15" y="221.93">....:::---------=+*@++%*+=++                    %+----::::::</tspan>
+<tspan x="15" y="234.71">....:----------==++      @+                      %----::::::</tspan>
+<tspan x="15" y="247.48">...:---------=+++*                              #=----::::::</tspan>
+<tspan x="15" y="260.26">...----===+==+*  @                             @=-----::::::</tspan>
+<tspan x="15" y="273.04">...----===-===+@ %                              =-----::::::</tspan>
+<tspan x="15" y="285.82">...:---------=#=++        @                      =----::::::</tspan>
+<tspan x="15" y="298.60">....:----------===#     @#+                      +----::::::</tspan>
+<tspan x="15" y="311.37">....::::--------=*+*=*++===+                     *----::::::</tspan>
+<tspan x="15" y="324.15">....::::::::----=+------====+                  @+=---:::::::</tspan>
+<tspan x="15" y="336.93">.....:::::::::::------------=+*                 =----:::::::</tspan>
+<tspan x="15" y="349.71">.....::::::::::::::---------==+ @@          *+%*%=--::::::::</tspan>
+<tspan x="15" y="362.48">......:::::::::::::::--------*=#==+++    ++===-==--:::::::::</tspan>
+<tspan x="15" y="375.26">......:::::::::::::::::-----------==#    +=-------::::::::::</tspan>
+<tspan x="15" y="388.04">.......::::::::::::::::::----------=++@ +=-------:::::::::::</tspan>
+<tspan x="15" y="400.82">........:::::::::::::::::::----------=+#+=------::::::::::::</tspan>
+<tspan x="15" y="413.60">.........:::::::::::::::::::::-------=+-------::::::::::::::</tspan>
+<tspan x="15" y="426.37">..........:::::::::::::::::::::::---------::::::::::::::::::</tspan>
+<tspan x="15" y="439.15">...........:::::::::::::::::::::::::::::::::::::::::::::::::</tspan>
+<tspan x="15" y="451.93">.............:::::::::::::::::::::::::::::::::::::::::::::::</tspan>
+</text>
+<text fill="#24292f" font-size="16px">
+<tspan x="447" y="31"><tspan class="title">soroush@eghdami</tspan> -————————————————————————————————————————-</tspan>
+<tspan x="447" y="51"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..................................</tspan><tspan class="cc"> </tspan><tspan class="value">Windows 11, Linux</tspan></tspan>
+<tspan x="447" y="71"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> </tspan><tspan class="cc">......................</tspan><tspan class="cc"> </tspan><tspan class="value" id="age_data">1 year, 8 months, 25 days</tspan></tspan>
+<tspan x="447" y="91"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..........................</tspan><tspan class="cc"> </tspan><tspan class="value">404: Location Not Found</tspan></tspan>
+<tspan x="447" y="111"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.......................</tspan><tspan class="cc"> </tspan><tspan class="value">Python Backend Developer</tspan></tspan>
+<tspan x="447" y="131"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..................................</tspan><tspan class="cc"> </tspan><tspan class="value">VS Code, PyCharm</tspan></tspan>
+<tspan x="447" y="151" class="cc">.</tspan>
+<tspan x="447" y="171"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Programming</tspan>:<tspan class="cc"> </tspan><tspan class="cc">...</tspan><tspan class="cc"> </tspan><tspan class="value">Python, JavaScript, SQL, Bash</tspan></tspan>
+<tspan x="447" y="191"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Computer</tspan>:<tspan class="cc"> </tspan><tspan class="cc">............</tspan><tspan class="cc"> </tspan><tspan class="value">HTML, CSS, REST, Docker</tspan></tspan>
+<tspan x="447" y="211"><tspan class="cc">. </tspan><tspan class="key">Languages</tspan>.<tspan class="key">Real</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.......................</tspan><tspan class="cc"> </tspan><tspan class="value">Persian, English</tspan></tspan>
+<tspan x="447" y="231" class="cc">.</tspan>
+<tspan x="447" y="251"><tspan class="cc">. </tspan><tspan class="key">Focus</tspan>.<tspan class="key">AI</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.............</tspan><tspan class="cc"> </tspan><tspan class="value">RAG Systems, LLM Apps, Retrieval</tspan></tspan>
+<tspan x="447" y="271"><tspan class="cc">. </tspan><tspan class="key">Focus</tspan>.<tspan class="key">Web</tspan>:<tspan class="cc"> </tspan><tspan class="cc">............</tspan><tspan class="cc"> </tspan><tspan class="value">Django, DRF, FastAPI, PostgreSQL</tspan></tspan>
+<tspan x="447" y="291"><tspan class="cc">. </tspan><tspan class="key">Hobbies</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.............</tspan><tspan class="cc"> </tspan><tspan class="value">Coffee, Clean APIs, Side Projects</tspan></tspan>
+<tspan x="447" y="311" class="cc">.</tspan>
+<tspan x="447" y="331">- Contact -——————————————————————————————————————————————-</tspan>
+<tspan x="447" y="351"><tspan class="cc">. </tspan><tspan class="key">Email</tspan>:<tspan class="cc"> </tspan><tspan class="cc">...........................</tspan><tspan class="cc"> </tspan><tspan class="value">Soroush.egh@gmail.com</tspan></tspan>
+<tspan x="447" y="371"><tspan class="cc">. </tspan><tspan class="key">Telegram</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..............................</tspan><tspan class="cc"> </tspan><tspan class="value">@inairplanemode</tspan></tspan>
+<tspan x="447" y="391"><tspan class="cc">. </tspan><tspan class="key">GitHub</tspan>:<tspan class="cc"> </tspan><tspan class="cc">................................</tspan><tspan class="cc"> </tspan><tspan class="value">Soroush-Eghdami</tspan></tspan>
+<tspan x="447" y="411" class="cc">.</tspan>
+<tspan x="447" y="431">- GitHub Stats -—————————————————————————————————————————-</tspan>
+<tspan x="447" y="451"><tspan class="cc">. </tspan><tspan class="key">Repos</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="repo_data_dots">........</tspan><tspan class="cc"> </tspan><tspan class="value" id="repo_data">28</tspan> {<tspan class="key">Contributed</tspan>: <tspan class="value" id="contrib_data">--</tspan>} | <tspan class="key">Stars</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="star_data_dots">.......</tspan><tspan class="cc"> </tspan><tspan class="value" id="star_data">45</tspan></tspan>
+<tspan x="447" y="471"><tspan class="cc">. </tspan><tspan class="key">Commits</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="commit_data_dots">.............</tspan><tspan class="cc"> </tspan><tspan class="value" id="commit_data">--</tspan> | <tspan class="key">Followers</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="follower_data_dots">.............</tspan><tspan class="cc"> </tspan><tspan class="value" id="follower_data">150</tspan></tspan>
+<tspan x="447" y="491"><tspan class="cc">. </tspan><tspan class="key">Lines of Code</tspan>:<tspan class="cc"> </tspan><tspan class="cc" id="loc_data_dots">.......................</tspan><tspan class="cc"> </tspan><tspan class="value" id="loc_data">--</tspan> ( <tspan class="addColor" id="loc_add">--</tspan><tspan class="addColor">++</tspan>, <tspan class="delColor" id="loc_del">--</tspan><tspan class="delColor">--</tspan> )</tspan>
+<tspan x="447" y="531"><tspan class="key">&gt; </tspan><tspan class="value">█<animate attributeName="opacity" values="1;0" dur="1.06s" calcMode="discrete" repeatCount="indefinite"/></tspan></tspan>
+</text>
 </svg>
