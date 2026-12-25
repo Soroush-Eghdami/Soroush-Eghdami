@@ -65,7 +65,7 @@ text, tspan {white-space: pre;}
 <text fill="#24292f" font-size="16px">
 <tspan x="447" y="31"><tspan class="title">soroush@eghdami</tspan> -————————————————————————————————————————-</tspan>
 <tspan x="447" y="51"><tspan class="cc">. </tspan><tspan class="key">OS</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..................................</tspan><tspan class="cc"> </tspan><tspan class="value">Windows 11, Linux</tspan></tspan>
-<tspan x="447" y="71"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> </tspan><tspan class="cc">......................</tspan><tspan class="cc"> </tspan><tspan class="value" id="age_data">1 year, 8 months, 28 days</tspan></tspan>
+<tspan x="447" y="71"><tspan class="cc">. </tspan><tspan class="key">Uptime</tspan>:<tspan class="cc"> </tspan><tspan class="cc">......................</tspan><tspan class="cc"> </tspan><tspan class="value" id="age_data">1 year, 8 months, 29 days</tspan></tspan>
 <tspan x="447" y="91"><tspan class="cc">. </tspan><tspan class="key">Host</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..........................</tspan><tspan class="cc"> </tspan><tspan class="value">404: Location Not Found</tspan></tspan>
 <tspan x="447" y="111"><tspan class="cc">. </tspan><tspan class="key">Kernel</tspan>:<tspan class="cc"> </tspan><tspan class="cc">.......................</tspan><tspan class="cc"> </tspan><tspan class="value">Python Backend Developer</tspan></tspan>
 <tspan x="447" y="131"><tspan class="cc">. </tspan><tspan class="key">IDE</tspan>:<tspan class="cc"> </tspan><tspan class="cc">..................................</tspan><tspan class="cc"> </tspan><tspan class="value">VS Code, PyCharm</tspan></tspan>
